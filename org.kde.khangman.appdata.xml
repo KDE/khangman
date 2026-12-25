@@ -47,6 +47,10 @@
   <name xml:lang="sa">खङमन्</name>
   <name xml:lang="sk">KHangMan</name>
   <name xml:lang="sl">KHangMan</name>
+  <name xml:lang="sr">К‑вешала</name>
+  <name xml:lang="sr-Latn">K‑vešala</name>
+  <name xml:lang="sr-ijekavian">К‑вјешала</name>
+  <name xml:lang="sr-ijekavianlatin">K‑vješala</name>
   <name xml:lang="sv">Hänga gubben</name>
   <name xml:lang="tr">K Adam Asmaca</name>
   <name xml:lang="uk">KHangMan</name>
@@ -92,6 +96,10 @@
   <summary xml:lang="sa">लटकन खेल</summary>
   <summary xml:lang="sk">Hra Hangman</summary>
   <summary xml:lang="sl">Igra vislic</summary>
+  <summary xml:lang="sr">Игра вешала</summary>
+  <summary xml:lang="sr-Latn">Igra vešala</summary>
+  <summary xml:lang="sr-ijekavian">Игра вјешала</summary>
+  <summary xml:lang="sr-ijekavianlatin">Igra vješala</summary>
   <summary xml:lang="sv">Hänga gubben-spel</summary>
   <summary xml:lang="tr">Adam Asmaca Oyunu</summary>
   <summary xml:lang="ug">Hangman ئويۇنى</summary>
@@ -135,6 +143,10 @@
     <p xml:lang="sa">KHangMan इति प्रसिद्धस्य hangman game इत्यस्य आधारेण निर्मितः क्रीडा । षड्वर्षाणि अपि च अधिकवयस्कानाम् बालकानां कृते अस्य उद्देश्यम् अस्ति । क्रीडायां क्रीडितुं शब्दानां अनेकाः वर्गाः सन्ति, यथा - पशवः (पशुशब्दाः) तथा च त्रयः कठिनतावर्गाः सन्ति : सुलभः, मध्यमः, कठिनः च । शब्दः यादृच्छिकरूपेण उद्धृतः भवति, अक्षराणि गुप्ताः भवन्ति, भवन्तः एकस्य पश्चात् अन्यस्य अक्षरस्य प्रयासं कृत्वा शब्दस्य अनुमानं कर्तुं अर्हन्ति । प्रत्येकं भवन्तः गलतपत्रस्य अनुमानं कुर्वन्ति तदा लटकनकारस्य चित्रस्य भागः आकृष्यते । भवन्तः लटकनस्य पूर्वं शब्दस्य अनुमानं अवश्यं कुर्वन्तु! भवतः १० प्रयासाः सन्ति।</p>
     <p xml:lang="sk">KHangMan je hra založená na známej hre Kat. Je určená pre deti od 6 rokov. Hra má niekoľko kategórií slov na hranie, napríklad zvieratá a tri stupne obtiažnosti: ľahká, stredná a ťažká. Slová sa vyberajú náhodne, písmená sa skryjú a musíte uhádnuť slovo skúšaním jedného písmena za druhým. Vždy keď neuhádnete písmeno, nakreslí sa časť obrázku kata. Musíte uhádnuť slovo skôr, ako vás kat popraví! Máte 10 pokusov.</p>
     <p xml:lang="sl">KHangMan je igra, ki temelji na dobro poznani igri vislic. Ciljna starostna skupina so otroci starejši od pet let. Igra ima številne kategorije besed (npr. Živali) in tri težavnostne stopnje: Lahko, Srednje in Težko. Beseda je naključno izbrana, črke so skrite, igralec pa mora besedo uganiti tako da posamično ugiba črke. Vsakič, ko je izbrana črka napačna, je izrisan del vislic. Besedo morate rešiti preden vas obesijo, pri tem pa vam je na voljo 10 poskusov.</p>
+    <p xml:lang="sr">К‑вешала — игра заснована на добро познатој игри вешала. Намењена је деци од шест година навише. Садржи више категорија речи, на пример Животиње (речи о животињама), и три категорије тежине: лако, средње и тешко. Реч се бира насумично, слова су скривена, а ви погађате реч испробавајући једно слово за другим. При сваком погрешном слову црта се још један део слике вешала. Морате погодити реч пре него што будете обешени! Имате 10 покушаја.</p>
+    <p xml:lang="sr-Latn">K‑vešala — igra zasnovana na dobro poznatoj igri vešala. Namenjena je deci od šest godina naviše. Sadrži više kategorija reči, na primer Životinje (reči o životinjama), i tri kategorije težine: lako, srednje i teško. Reč se bira nasumično, slova su skrivena, a vi pogađate reč isprobavajući jedno slovo za drugim. Pri svakom pogrešnom slovu crta se još jedan deo slike vešala. Morate pogoditi reč pre nego što budete obešeni! Imate 10 pokušaja.</p>
+    <p xml:lang="sr-ijekavian">К‑вјешала — игра заснована на добро познатој игри вјешала. Намијењена је дјеци од шест година навише. Садржи више категорија ријечи, на примјер Животиње (ријечи о животињама), и три категорије тежине: лако, средње и тешко. Ријеч се бира насумично, слова су скривена, а ви погађате ријеч испробавајући једно слово за другим. При сваком погрешном слову црта се још један дио слике вјешала. Морате погодити ријеч прије него што будете објешени! Имате 10 покушаја.</p>
+    <p xml:lang="sr-ijekavianlatin">K‑vješala — igra zasnovana na dobro poznatoj igri vješala. Namijenjena je djeci od šest godina naviše. Sadrži više kategorija riječi, na primjer Životinje (riječi o životinjama), i tri kategorije težine: lako, srednje i teško. Riječ se bira nasumično, slova su skrivena, a vi pogađate riječ isprobavajući jedno slovo za drugim. Pri svakom pogrešnom slovu crta se još jedan dio slike vješala. Morate pogoditi riječ prije nego što budete obješeni! Imate 10 pokušaja.</p>
     <p xml:lang="sv">Hänga gubben är ett spel baserat på det välkända Hänga gubben spelet. Det är avsett för barn i åldrarna sex och uppåt. Spelet har flera ordkategorier att spela med, däribland Djur (djurord), och tre svårighetsnivåer: Lätt, Normal och Svår. Ett ord väljes slumpmässigt, bokstäverna är dolda och du måste gissa ordet genom att försöka med en bokstav i taget. Varje gång du gissar fel bokstav, ritas en del av bilden av en hängd gubbe. Du måste gissa ordet innan du blir hängd! Du har tio försök.</p>
     <p xml:lang="tr">K Adam Asmaca, iyi bilinen adam asmaca oyununa dayanır. Altı yaş ve üzeri çocuklara yöneliktir. Oyunun Hayvanlar (hayvan sözcükleri) gibi çeşitli sözcük kategorileri ve Kolay, Orta ve Zor olmak üzere üç zorluk düzeyi vardır. Bir sözcük harfleri gizli bir şekilde rastgele seçilir ve harf harf sözcüğü tahmin etmeniz gerekir. Her hatalı harf tahmininizde asılan adamın bir parçası çizilir. Tamamen asılmadan sözcüğü tahmin etmeniz gerekir. 10 deneme hakkınız vardır.</p>
     <p xml:lang="uk">KHangMan — це гра, заснована на відомій грі у ката. Її призначено для дітей віком від шести років. У грі є декілька категорій слів, зокрема Тварини (назви тварин), і три категорії складності: Проста, Середня і Складна. Слово вибирається випадковим чином, і всі його літери на початку сховані від вас. Ви повинні вгадати слово, послідовно намагаючись вгадати його літери. Кожного разу, коли ви називатимете літеру, якої у слові немає, домальовуватиметься частина зображення людини на шибениці. Ви повинні вгадати слово, перш ніж вас повісять! У вас десять спроб.</p>
@@ -185,6 +197,10 @@
       <caption xml:lang="sa">KHangMan खेलते हुए</caption>
       <caption xml:lang="sk">Hranie KHangMan</caption>
       <caption xml:lang="sl">Igra KHangMan</caption>
+      <caption xml:lang="sr">Играње К‑вешала</caption>
+      <caption xml:lang="sr-Latn">Igranje K‑vešala</caption>
+      <caption xml:lang="sr-ijekavian">Играње К‑вјешала</caption>
+      <caption xml:lang="sr-ijekavianlatin">Igranje K‑vješala</caption>
       <caption xml:lang="sv">Spela Hänga gubben</caption>
       <caption xml:lang="tr">K Adam Asmaca oynarken</caption>
       <caption xml:lang="uk">Гра у KHangMan</caption>
