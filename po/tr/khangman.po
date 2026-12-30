@@ -19,7 +19,7 @@ msgstr ""
 "Project-Id-Version: kdeedu-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-11 00:39+0000\n"
-"PO-Revision-Date: 2026-11-23 18:14+0300\n"
+"PO-Revision-Date: 2026-12-30 00:13+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -27,7 +27,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #. i18n: tag theme attribute uiname
 #: ../themes/standardthemes.xml:4
@@ -313,7 +313,7 @@ msgstr "Rinse"
 #: main.cpp:70
 #, kde-format
 msgid "Dutch data files"
-msgstr "Danca veri dosyaları"
+msgstr "Felemenkçe veri dosyaları"
 
 #: main.cpp:71
 #, kde-format
@@ -323,7 +323,7 @@ msgstr "Lukáš Tinkl"
 #: main.cpp:72
 #, kde-format
 msgid "Czech data files"
-msgstr "Danca veri dosyaları"
+msgstr "Çekçe veri dosyaları"
 
 #: main.cpp:73
 #, kde-format
@@ -363,7 +363,7 @@ msgstr "Chusslove Illich"
 #: main.cpp:80
 #, kde-format
 msgid "Serbian (Cyrillic and Latin) data files"
-msgstr "Sırpça veri dosyaları"
+msgstr "Sırpça (Kiril ve Latin) veri dosyaları"
 
 #: main.cpp:81
 #, kde-format
@@ -393,7 +393,7 @@ msgstr "Gaute Hvoslef Kvalnes"
 #: main.cpp:86
 #, kde-format
 msgid "Norwegian (Nynorsk) data files"
-msgstr "Norveççe veri dosyaları"
+msgstr "Nynorsk Norveççesi veri dosyaları"
 
 #: main.cpp:87
 #, kde-format
@@ -525,7 +525,7 @@ msgstr "Duraklat"
 #: qml/GamePage.qml:241
 #, kde-format
 msgid "Play"
-msgstr "Yürüt"
+msgstr "Oyna"
 
 #: qml/GamePage.qml:272
 #, kde-format
@@ -637,7 +637,7 @@ msgstr "Saniye türünden sözcük çözme süresi"
 #: qml/Settings/SettingsPage.qml:68
 #, kde-format
 msgid "The duration for showing the hint for the actual word"
-msgstr "Gerçek sözcük için ipucu gösterim süresi"
+msgstr "Geçerli sözcük için ipucunun gösterilme süresi"
 
 #: qml/Settings/SettingsPage.qml:81
 #, kde-format
