@@ -230,7 +230,10 @@ void KHangMan::calculateNetScore()
 
 bool KHangMan::containsChar(const QString &sChar) const
 {
-    return m_originalWord.contains(sChar) || stripAccents(m_originalWord).contains(sChar);
+    const QString normalizedWord = LangUtils::shouldStripAccents(Prefs::selectedLanguage()) ? stripAccents(m_originalWord) 
+                                                                                            : m_originalWord;
+
+    return normalizedWord.contains(sChar);
 }
 
 int KHangMan::resolveTime()
