@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: khangman\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-07-11 00:39+0000\n"
+"POT-Creation-Date: 2027-01-01 00:55+0000\n"
 "PO-Revision-Date: 2026-08-22 19:54+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -92,13 +92,13 @@ msgstr ""
 msgid "No word list loaded"
 msgstr "Ez da hitz-zerrendarik zamatu"
 
-#: khangman.cpp:410
+#: khangman.cpp:413
 #, kde-format
 msgctxt "@item:inlistbox no language for that locale"
 msgid "None"
 msgstr "Bat ere ez"
 
-#: khangman.cpp:432
+#: khangman.cpp:435
 #, kde-format
 msgid "No kvtml files found."
 msgstr "Ez da KVTML fitxategirik aurkitu."
